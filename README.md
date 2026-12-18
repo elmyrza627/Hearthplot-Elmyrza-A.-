@@ -1,4 +1,3 @@
-# Sigma
 Sigma
 # Hearthplot
 
