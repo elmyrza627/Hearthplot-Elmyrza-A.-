@@ -14,10 +14,10 @@ The player explores the wilderness, gathers resources, constructs and expands a 
 
 ## Prototype screenshots
 
-![Gameplay View 1](screenshots/screen1.png)
+![Gameplay View 1](screen1.png)
 *Caption: Overview of the main game world, HUD, and starting area.*
 
-![Gameplay View 2](screenshots/screen2.png)
+![Gameplay View 2](screen2.png)
 *Caption: Testing the building system and environmental effects.*
 
 ## How one feature works
